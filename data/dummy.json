@@ -1,0 +1,299 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/data/assets/prof1.jpeg"
+      },
+      "image": "/data/assets/img1.jpeg",
+      "caption": "Sunset paaka vandhen... mosquito bite vaangitu poiten 🌇🦟 #NatureFails",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Bro photo vida caption dhan semma 😂"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Idhu enga da? Naanum poi mosquito kitta kadika poren 😆"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "travel_bug",
+        "profile_pic": "/data/assets/prof2.jpeg"
+      },
+      "image": "/data/assets/img2.jpeg",
+      "caption": "Coffee kudikka vandhen... bill paathu shock aayiten ☕💸 #LuxuryProblems",
+      "likes": 342,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Coffee ah illa loan ah bro? 😭"
+        },
+        {
+          "user": "sara_k",
+          "comment": "One coffee = one week salary pola 😂"
+        }
+      ],
+      "timestamp": "2025-02-12T08:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodie_vibes",
+        "profile_pic": "/data/assets/prof3.jpeg"
+      },
+      "image": "/data/assets/img3.jpeg",
+      "caption": "Pasta senjen... family ellarum noodles nu nenachutanga 🍝😂 #MasterChefFail",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "travel_bug",
+          "comment": "Recipe venam bro, ambulance number podu 🤣"
+        }
+      ],
+      "timestamp": "2025-02-12T19:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "pixel_architect",
+        "profile_pic": "/data/assets/prof4.jpeg"
+      },
+      "image": "/data/assets/img4.jpeg",
+      "caption": "Bird photo edukka 2 hours wait panninen... bird ennai paathu sirichitu pochu 🦅😂",
+      "likes": 512,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Bird: 'Ivanukku vera vela illa pola' 🤣"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Bird oda confidence level 🔥😂"
+        }
+      ],
+      "timestamp": "2025-02-13T11:20:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "city_explorer",
+        "profile_pic": "/data/assets/prof5.jpeg"
+      },
+      "image": "/data/assets/img5.jpeg",
+      "caption": "Night walk nu veliya vandhen... amma call panni milk packet vaanga sonanga 🏙️🥛😂",
+      "likes": 215,
+      "comments": [
+        {
+          "user": "foodie_vibes",
+          "comment": "Ultimate plot twist da idhu 🤣"
+        }
+      ],
+      "timestamp": "2025-02-13T23:10:00Z"
+    }
+  ],
+  "profile": {
+    "id": 107,
+    "username": "samuel_474",
+    "name": "samuel",
+    "about": "Lost in the right direction. 🗺️",
+    "profile_pic": "/data/assets/sam.jpeg"
+  },
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/data/assets/prof1.jpeg"
+      },
+      "image": "/data/assets/story1.jpeg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "travel_bug",
+        "profile_pic": "/data/assets/prof2.jpeg"
+      },
+      "image": "/data/assets/story2.jpeg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodie_vibes",
+        "profile_pic": "/data/assets/prof3.jpeg"
+      },
+      "image": "/data/assets/story3.jpeg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "pixel_architect",
+        "profile_pic": "/data/assets/prof4.jpeg"
+      },
+      "image": "/data/assets/story4.jpeg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "city_explorer",
+        "profile_pic": "/data/assets/prof5.jpeg"
+      },
+      "image": "/data/assets/story5.jpeg"
+    },{
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "life_explorer",
+        "profile_pic": "/data/assets/prof6.jpeg"
+      },
+      "image": "/data/assets/story6.jpeg"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profile_pic": "/data/assets/prof1.jpeg"
+    },
+    {
+      "id": "102",
+      "username": "travel_bug",
+      "profile_pic": "/data/assets/prof2.jpeg"
+    },
+    {
+      "id": "103",
+      "username": "foodie_vibes",
+      "profile_pic": "/data/assets/prof3.jpeg"
+    },
+    {
+      "id": "104",
+      "username": "pixel_architect",
+      "profile_pic": "/data/assets/prof4.jpeg"
+    },
+    {
+      "id": "105",
+      "username": "city_explorer",
+      "profile_pic": "/data/assets/prof5.jpeg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "111",
+      "username": "travel_bug",
+      "profile_pic": "/data/assets/prof2.jpeg"
+    },
+    {
+      "id": "113",
+      "username": "john_doe",
+      "profile_pic": "/data/assets/prof1.jpeg"
+    },
+    {
+      "id": "112",
+      "username": "john_doe",
+      "profile_pic": "/data/assets/prof3.jpeg"
+    },
+    {
+      "id": "114",
+      "username": "pixel_architect",
+      "profile_pic": "/data/assets/prof4.jpeg"
+    },
+    {
+      "id": "115",
+      "username": "city_explorer",
+      "profile_pic": "/data/assets/prof5.jpeg"
+    },
+    {
+      "id": "116",
+      "username": "_bugg46",
+      "profile_pic": "/data/assets/img2.jpeg"
+    },
+    {
+      "id": "117",
+      "username": "doe_7778",
+      "profile_pic": "/data/assets/img1.jpeg"
+    },
+    {
+      "id": "118",
+      "username": "john_the_ripper2454",
+      "profile_pic": "/data/assets/img3.jpeg"
+    },
+    {
+      "id": "119",
+      "username": "Makima_4427",
+      "profile_pic": "/data/assets/img4.jpeg"
+    },
+    {
+      "id": "110",
+      "username": "echidna_3563",
+      "profile_pic": "/data/assets/img5.jpeg"
+    }
+  ],
+  "following": [
+    {
+      "id": "131",
+      "username": "sara_h",
+      "profile_pic": "/data/assets/prof1.jpeg"
+    },
+    {
+      "id": "132",
+      "username": "john_doe",
+      "profile_pic": "/data/assets/prof2.jpeg"
+    },
+    {
+      "id": "133",
+      "username": "foodie_vibes",
+      "profile_pic": "/data/assets/prof3.jpeg"
+    },
+    {
+      "id": "134",
+      "username": "pixel_architect",
+      "profile_pic": "/data/assets/prof4.jpeg"
+    },
+    {
+      "id": "135",
+      "username": "city_explorer",
+      "profile_pic": "/data/assets/prof5.jpeg"
+    },
+    {
+      "id": "136",
+      "username": "_bugg46",
+      "profile_pic": "/data/assets/img2.jpeg"
+    },
+    {
+      "id": "137",
+      "username": "doe_7778",
+      "profile_pic": "/data/assets/img1.jpeg"
+    },
+    {
+      "id": "138",
+      "username": "john_the_ripper2454",
+      "profile_pic": "/data/assets/img3.jpeg"
+    },
+    {
+      "id": "139",
+      "username": "Makima_4427",
+      "profile_pic": "/data/assets/img4.jpeg"
+    },
+    {
+      "id": "140",
+      "username": "echidna_3563",
+      "profile_pic": "/data/assets/img5.jpeg"
+    }
+  ]
+}
